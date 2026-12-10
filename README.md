@@ -75,17 +75,7 @@ You can also use the **Live Server** extension in VS Code.
 
 ## Screenshots
 
-### Home Dashboard
-![Home dashboard]
-<img src="C:\Users\ASUS\Pictures\Screenshots\Screenshot 2026-10-31 113002.png" alt="Home dashboard" width="300">
-### When to Go
-![Hourly crowd chart](screenshots/when-to-go.png)
 
-### Find My Way
-![Venue map with routes](screenshots/find-my-way.png)
-
-### Family Safety Card
-![Family safety card with QR code](screenshots/family-card.png)
 
 ## Known Limitations
 
