@@ -75,10 +75,8 @@ You can also use the **Live Server** extension in VS Code.
 
 ## Screenshots
 
-## Screenshots
-
 ### Home Dashboard
-![Home dashboard](screenshots/home.png)
+![Home dashboard]("C:\Users\ASUS\Pictures\Screenshots\Screenshot 2026-10-31 113002.png")
 
 ### When to Go
 ![Hourly crowd chart](screenshots/when-to-go.png)
